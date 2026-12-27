@@ -1,0 +1,14 @@
+{
+  "grade": "teal_orange",
+  "pace": "balanced",
+  "transition_intensity": 1,
+  "grain": 0.035,
+  "vignette": 0.22,
+  "sfx_level": 1.0,
+  "font": "Anton-Regular.ttf",
+  "caption_font": "Poppins-Bold.ttf",
+  "ae_font": "Anton-Regular",
+  "ae_caption_font": "Poppins-Bold",
+  "sfx_dir": "",
+  "texts": []
+}
